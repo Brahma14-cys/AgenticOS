@@ -1,0 +1,624 @@
+{
+  "facts": {
+    "like": {
+      "key": "like",
+      "value": "python",
+      "timestamp": "2026-07-30T16:27:45.743401+00:00",
+      "source_command": "remember I like python"
+    },
+    "name": {
+      "key": "name",
+      "value": "hema",
+      "timestamp": "2026-07-30T16:27:45.754482+00:00",
+      "source_command": "remember my name is hema"
+    },
+    "parallel_key": {
+      "key": "parallel_key",
+      "value": "parallel_value",
+      "timestamp": "2026-07-31T15:12:45.641159+00:00",
+      "source_command": ""
+    },
+    "previous_report_context": {
+      "key": "previous_report_context",
+      "value": "Version 0.1 Alpha Specs",
+      "timestamp": "2026-07-31T15:12:34.579855+00:00",
+      "source_command": ""
+    },
+    "previous_specs": {
+      "key": "previous_specs",
+      "value": "Specs v0.1",
+      "timestamp": "2026-08-02T14:46:59.446750+00:00",
+      "source_command": ""
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2026-07-29T18:25:18.395206+00:00",
+      "command": "launch calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-29T18:25:44.901798+00:00",
+      "command": "find report.txt",
+      "intent": "SEARCH_FILE",
+      "response": "File Not Found."
+    },
+    {
+      "timestamp": "2026-07-29T18:25:55.301390+00:00",
+      "command": "detect hardware",
+      "intent": "DETECT_HARDWARE",
+      "response": "CPU: 20 cores, 14.1% usage\nRAM: 15.64 GB total, 60.2% used\nDisk: 295.34 GB total, 87.0% used\nGPU: No dedicated GPU detected"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:27.635769+00:00",
+      "command": "Launch calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.058487+00:00",
+      "command": "Detect hardware",
+      "intent": "DETECT_HARDWARE",
+      "response": "CPU: 20 cores, 17.3% usage\nRAM: 15.64 GB total, 59.3% used\nDisk: 295.34 GB total, 86.8% used\nGPU: No dedicated GPU detected"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.361430+00:00",
+      "command": "What is my CPU usage?",
+      "intent": "GET_CPU_USAGE",
+      "response": "CPU Usage: 11.8%"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.363742+00:00",
+      "command": "What is my memory usage?",
+      "intent": "GET_MEMORY_USAGE",
+      "response": "Memory Usage: 59.3% (6.36 GB free)"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.500863+00:00",
+      "command": "network status",
+      "intent": "GET_NETWORK_STATUS",
+      "response": "Network status: Online\nActive interfaces: Ethernet 2, Loopback Pseudo-Interface 1, VMware Network Adapter VMnet1, VMware Network Adapter VMnet8, Wi-Fi\nData sent: 27.59 MB, received: 29.89 MB"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.502910+00:00",
+      "command": "Find hello",
+      "intent": "SEARCH_FILE",
+      "response": "File Not Found."
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.505309+00:00",
+      "command": "remember I like python",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (like = python)"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.507116+00:00",
+      "command": "what do I like",
+      "intent": "RECALL_FACT",
+      "response": "python"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.509605+00:00",
+      "command": "remember my name is hema",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (name = hema)"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.511267+00:00",
+      "command": "what is my name",
+      "intent": "RECALL_FACT",
+      "response": "hema"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.516051+00:00",
+      "command": "create file hello.txt",
+      "intent": "CREATE_FILE",
+      "response": "Created 'hello.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.518839+00:00",
+      "command": "write hello world",
+      "intent": "WRITE_FILE",
+      "response": "Written to 'hello.txt' successfully."
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.520904+00:00",
+      "command": "read hello.txt",
+      "intent": "READ_FILE",
+      "response": "hello world"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.523505+00:00",
+      "command": "list files",
+      "intent": "LIST_FILES",
+      "response": "hello.txt"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.527257+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-07-30T15:27:28.529575+00:00",
+      "command": "Shutdown system",
+      "intent": "SYSTEM_SHUTDOWN",
+      "response": "System shutdown initiated. (simulated - no real shutdown is performed by AgenticOS in this environment)"
+    },
+    {
+      "timestamp": "2026-07-30T15:34:34.006937+00:00",
+      "command": "Launch calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:34:49.027982+00:00",
+      "command": "Detect hardware",
+      "intent": "DETECT_HARDWARE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:35:04.057683+00:00",
+      "command": "What is my CPU usage?",
+      "intent": "GET_CPU_USAGE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:35:19.089561+00:00",
+      "command": "What is my memory usage?",
+      "intent": "GET_MEMORY_USAGE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:35:34.123242+00:00",
+      "command": "network status",
+      "intent": "GET_NETWORK_STATUS",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:35:49.144370+00:00",
+      "command": "Find hello",
+      "intent": "SEARCH_FILE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:36:04.169554+00:00",
+      "command": "remember I like python",
+      "intent": "REMEMBER_FACT",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:36:19.191257+00:00",
+      "command": "what do I like",
+      "intent": "RECALL_FACT",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:36:34.221987+00:00",
+      "command": "remember my name is hema",
+      "intent": "REMEMBER_FACT",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:36:49.255900+00:00",
+      "command": "what is my name",
+      "intent": "RECALL_FACT",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:37:04.286849+00:00",
+      "command": "create file hello.txt",
+      "intent": "CREATE_FILE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:37:19.303886+00:00",
+      "command": "write hello world",
+      "intent": "WRITE_FILE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:37:34.338157+00:00",
+      "command": "read hello.txt",
+      "intent": "READ_FILE",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:37:49.349344+00:00",
+      "command": "list files",
+      "intent": "LIST_FILES",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:38:04.387589+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:38:19.410755+00:00",
+      "command": "Shutdown system",
+      "intent": "SYSTEM_SHUTDOWN",
+      "response": "Blocked by security policy: Security check failed: Timeout waiting for reply from security_agent"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:44.972656+00:00",
+      "command": "Launch calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.429980+00:00",
+      "command": "Detect hardware",
+      "intent": "DETECT_HARDWARE",
+      "response": "CPU: 20 cores, 17.6% usage\nRAM: 15.64 GB total, 60.4% used\nDisk: 295.34 GB total, 86.9% used\nGPU: No dedicated GPU detected"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.735270+00:00",
+      "command": "What is my CPU usage?",
+      "intent": "GET_CPU_USAGE",
+      "response": "CPU Usage: 9.3%"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.740267+00:00",
+      "command": "What is my memory usage?",
+      "intent": "GET_MEMORY_USAGE",
+      "response": "Memory Usage: 60.4% (6.19 GB free)"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.864725+00:00",
+      "command": "network status",
+      "intent": "GET_NETWORK_STATUS",
+      "response": "Network status: Online\nActive interfaces: Ethernet 2, Loopback Pseudo-Interface 1, VMware Network Adapter VMnet1, VMware Network Adapter VMnet8, Wi-Fi\nData sent: 0.95 MB, received: 3.38 MB"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.870331+00:00",
+      "command": "Find hello",
+      "intent": "SEARCH_FILE",
+      "response": "File Found: hello.txt"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.872502+00:00",
+      "command": "remember I like python",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (like = python)"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.875214+00:00",
+      "command": "what do I like",
+      "intent": "RECALL_FACT",
+      "response": "python"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.880443+00:00",
+      "command": "remember my name is hema",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (name = hema)"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.881828+00:00",
+      "command": "what is my name",
+      "intent": "RECALL_FACT",
+      "response": "hema"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.887217+00:00",
+      "command": "create file hello.txt",
+      "intent": "CREATE_FILE",
+      "response": "'hello.txt' already exists. Using it as the active file."
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.891204+00:00",
+      "command": "write hello world",
+      "intent": "WRITE_FILE",
+      "response": "Written to 'hello.txt' successfully."
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.892988+00:00",
+      "command": "read hello.txt",
+      "intent": "READ_FILE",
+      "response": "hello world"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.899102+00:00",
+      "command": "list files",
+      "intent": "LIST_FILES",
+      "response": "hello.txt"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.901610+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-07-30T15:46:45.905660+00:00",
+      "command": "Shutdown system",
+      "intent": "SYSTEM_SHUTDOWN",
+      "response": "System shutdown initiated. (simulated - no real shutdown is performed by AgenticOS in this environment)"
+    },
+    {
+      "timestamp": "2026-07-30T15:48:10.566575+00:00",
+      "command": "cpu usage",
+      "intent": "GET_CPU_USAGE",
+      "response": "CPU Usage: 12.4%"
+    },
+    {
+      "timestamp": "2026-07-30T15:49:17.513080+00:00",
+      "command": "memory usage",
+      "intent": "GET_MEMORY_USAGE",
+      "response": "Memory Usage: 59.7% (6.31 GB free)"
+    },
+    {
+      "timestamp": "2026-07-30T16:01:51.350011+00:00",
+      "command": "open calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T16:01:59.796780+00:00",
+      "command": "open spotify",
+      "intent": "OPEN_APPLICATION",
+      "response": "'Spotify' is not installed on this system."
+    },
+    {
+      "timestamp": "2026-07-30T16:26:19.030819+00:00",
+      "command": "Find project report",
+      "intent": "SEARCH_FILE",
+      "response": "File Not Found."
+    },
+    {
+      "timestamp": "2026-07-30T16:26:26.584375+00:00",
+      "command": "Delete system file",
+      "intent": "DELETE_FILE",
+      "response": "'system file' does not exist"
+    },
+    {
+      "timestamp": "2026-07-30T16:26:37.119396+00:00",
+      "command": "find readme.md",
+      "intent": "SEARCH_FILE",
+      "response": "File Not Found."
+    },
+    {
+      "timestamp": "2026-07-30T16:26:47.840788+00:00",
+      "command": "find README.md",
+      "intent": "SEARCH_FILE",
+      "response": "File Not Found."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:04.958604+00:00",
+      "command": "create hello.txt",
+      "intent": "UNKNOWN",
+      "response": "Sorry, I didn't understand that command."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:19.897674+00:00",
+      "command": "create hello.txtexit",
+      "intent": "UNKNOWN",
+      "response": "Sorry, I didn't understand that command."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:44.896423+00:00",
+      "command": "Launch calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.293851+00:00",
+      "command": "Detect hardware",
+      "intent": "DETECT_HARDWARE",
+      "response": "CPU: 20 cores, 19.1% usage\nRAM: 15.64 GB total, 62.4% used\nDisk: 295.34 GB total, 86.9% used\nGPU: No dedicated GPU detected"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.599446+00:00",
+      "command": "What is my CPU usage?",
+      "intent": "GET_CPU_USAGE",
+      "response": "CPU Usage: 13.6%"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.601165+00:00",
+      "command": "What is my memory usage?",
+      "intent": "GET_MEMORY_USAGE",
+      "response": "Memory Usage: 62.4% (5.88 GB free)"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.734423+00:00",
+      "command": "network status",
+      "intent": "GET_NETWORK_STATUS",
+      "response": "Network status: Online\nActive interfaces: Ethernet 2, Loopback Pseudo-Interface 1, VMware Network Adapter VMnet1, VMware Network Adapter VMnet8, Wi-Fi\nData sent: 22.98 MB, received: 36.31 MB"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.742051+00:00",
+      "command": "Find hello",
+      "intent": "SEARCH_FILE",
+      "response": "File Found: hello.txt"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.744694+00:00",
+      "command": "remember I like python",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (like = python)"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.750528+00:00",
+      "command": "what do I like",
+      "intent": "RECALL_FACT",
+      "response": "python"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.756761+00:00",
+      "command": "remember my name is hema",
+      "intent": "REMEMBER_FACT",
+      "response": "Stored successfully. (name = hema)"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.759999+00:00",
+      "command": "what is my name",
+      "intent": "RECALL_FACT",
+      "response": "hema"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.763930+00:00",
+      "command": "create file hello.txt",
+      "intent": "CREATE_FILE",
+      "response": "'hello.txt' already exists. Using it as the active file."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.771403+00:00",
+      "command": "write hello world",
+      "intent": "WRITE_FILE",
+      "response": "Written to 'hello.txt' successfully."
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.773021+00:00",
+      "command": "read hello.txt",
+      "intent": "READ_FILE",
+      "response": "hello world"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.776215+00:00",
+      "command": "list files",
+      "intent": "LIST_FILES",
+      "response": "hello.txt"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.781819+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-07-30T16:27:45.785291+00:00",
+      "command": "Shutdown system",
+      "intent": "SYSTEM_SHUTDOWN",
+      "response": "System shutdown initiated. (simulated - no real shutdown is performed by AgenticOS in this environment)"
+    },
+    {
+      "timestamp": "2026-07-30T16:28:11.816363+00:00",
+      "command": "create file hello.txt",
+      "intent": "CREATE_FILE",
+      "response": "'hello.txt' already exists. Using it as the active file."
+    },
+    {
+      "timestamp": "2026-07-30T16:28:27.643572+00:00",
+      "command": "create file sample.txt",
+      "intent": "CREATE_FILE",
+      "response": "Created 'sample.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:28:42.147912+00:00",
+      "command": "delete file sample.txt",
+      "intent": "DELETE_FILE",
+      "response": "Deleted 'sample.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:28:50.045411+00:00",
+      "command": "delete file hello.txt",
+      "intent": "DELETE_FILE",
+      "response": "Deleted 'hello.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:29:29.742314+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-07-30T16:33:29.799037+00:00",
+      "command": "Open calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T16:33:36.496731+00:00",
+      "command": "create file project_report.txt",
+      "intent": "CREATE_FILE",
+      "response": "Created 'project_report.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:33:36.505862+00:00",
+      "command": "write hello from report",
+      "intent": "WRITE_FILE",
+      "response": "Written to 'project_report.txt' successfully."
+    },
+    {
+      "timestamp": "2026-07-30T16:33:36.509663+00:00",
+      "command": "Find project_report",
+      "intent": "SEARCH_FILE",
+      "response": "File Found: project_report.txt"
+    },
+    {
+      "timestamp": "2026-07-30T16:33:41.506161+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-07-30T16:39:01.607176+00:00",
+      "command": "open spotify",
+      "intent": "OPEN_APPLICATION",
+      "response": "'Spotify' is not installed on this system."
+    },
+    {
+      "timestamp": "2026-07-30T16:39:09.428505+00:00",
+      "command": "create file bye.txt",
+      "intent": "CREATE_FILE",
+      "response": "Created 'bye.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:39:16.619559+00:00",
+      "command": "delete file bye.txt",
+      "intent": "DELETE_FILE",
+      "response": "Deleted 'bye.txt'."
+    },
+    {
+      "timestamp": "2026-07-30T16:55:27.849277+00:00",
+      "command": "Open calculator",
+      "intent": "OPEN_APPLICATION",
+      "response": "Calculator opens."
+    },
+    {
+      "timestamp": "2026-07-30T16:55:36.559577+00:00",
+      "command": "create file project_report.txt",
+      "intent": "CREATE_FILE",
+      "response": "'project_report.txt' already exists. Using it as the active file."
+    },
+    {
+      "timestamp": "2026-07-30T16:55:36.567079+00:00",
+      "command": "write hello from report",
+      "intent": "WRITE_FILE",
+      "response": "Written to 'project_report.txt' successfully."
+    },
+    {
+      "timestamp": "2026-07-30T16:55:36.573050+00:00",
+      "command": "Find project_report",
+      "intent": "SEARCH_FILE",
+      "response": "File Found: project_report.txt"
+    },
+    {
+      "timestamp": "2026-07-30T16:55:41.565604+00:00",
+      "command": "sudo rm -rf / everything",
+      "intent": "UNKNOWN",
+      "response": "Blocked by security policy: Command matches blocked pattern (rm\\s+-rf\\s+/)"
+    },
+    {
+      "timestamp": "2026-08-02T14:46:59.229317+00:00",
+      "command": "Find project_files",
+      "intent": "SEARCH_FILE",
+      "response": "File Found: project_files.txt"
+    },
+    {
+      "timestamp": "2026-08-02T14:46:59.242975+00:00",
+      "command": "Open browser",
+      "intent": "OPEN_APPLICATION",
+      "response": "'Browser' is not installed on this system."
+    },
+    {
+      "timestamp": "2026-08-02T14:46:59.245396+00:00",
+      "command": "delete file system configuration",
+      "intent": "DELETE_FILE",
+      "response": "Blocked by security policy: Command matches blocked pattern (system configuration)"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+2026-07-29 23:55:05 | INFO     | memory_agent | No existing memory file at data\memory.json; starting fresh
+2026-07-29 23:55:05 | INFO     | memory_agent | Memory Agent started (version=0.1.0)
+2026-07-30 20:57:27 | INFO     | memory_agent | Loaded 0 facts and 3 history entries
+2026-07-30 20:57:27 | INFO     | memory_agent | Memory Agent started (version=0.1.0)
+2026-07-30 20:57:28 | INFO     | memory_agent | Saved fact: like = python
+2026-07-30 20:57:28 | INFO     | memory_agent | Saved fact: name = hema
+2026-07-30 20:57:28 | INFO     | memory_agent | Memory Agent stopped

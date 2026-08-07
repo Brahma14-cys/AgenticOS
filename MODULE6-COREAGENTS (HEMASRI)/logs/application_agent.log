@@ -1,0 +1,5 @@
+2026-07-29 23:55:05 | INFO     | application_agent | Application Agent started (version=0.1.0)
+2026-07-29 23:55:18 | INFO     | application_agent | Launched Calculator (pid=19100, exe=C:\WINDOWS\system32\calc.EXE)
+2026-07-30 20:57:27 | INFO     | application_agent | Application Agent started (version=0.1.0)
+2026-07-30 20:57:27 | INFO     | application_agent | Launched Calculator (pid=18288, exe=C:\WINDOWS\system32\calc.EXE)
+2026-07-30 20:57:28 | INFO     | application_agent | Application Agent stopped

@@ -1,0 +1,1882 @@
+[2026-07-30 21:04:18] [INFO] [memory_agent] Loaded 2 facts and 19 history entries
+[2026-07-30 21:04:18] [INFO] [security_agent] Loaded 2 audit records
+[2026-07-30 21:04:18] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [file_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [file_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [application_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [application_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [device_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [device_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [network_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [network_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:04:18] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:04:18] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:04:18] [INFO] [security_agent] Event loop started
+[2026-07-30 21:04:18] [INFO] [security_agent] Agent Started
+[2026-07-30 21:04:18] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:04:19] [INFO] [intent_agent] Resolved 'Launch calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 21:04:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:24] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:04:24] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:24] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:29] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:04:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:34] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:04:34] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:04:34] [WARNING] [intent_agent] Command blocked: 'Launch calculator' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:04:34] [INFO] [intent_agent] Resolved 'Detect hardware' -> DETECT_HARDWARE (confidence=1.00, entities={})
+[2026-07-30 21:04:34] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:34] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:34] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:34] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:39] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:04:39] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:39] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:44] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:04:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:45] [INFO] [memory_agent] Loaded 2 facts and 20 history entries
+[2026-07-30 21:04:45] [INFO] [security_agent] Loaded 2 audit records
+[2026-07-30 21:04:45] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [file_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [file_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [application_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [application_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [device_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [device_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [network_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [network_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:04:45] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:04:45] [INFO] [security_agent] Event loop started
+[2026-07-30 21:04:45] [INFO] [security_agent] Agent Started
+[2026-07-30 21:04:45] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:04:45] [INFO] [intent_agent] Resolved 'Launch calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 21:04:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:45] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 21:04:45] [INFO] [application_agent] Launched Calculator (pid=7152, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 21:04:45] [INFO] [intent_agent] Resolved 'Detect hardware' -> DETECT_HARDWARE (confidence=1.00, entities={})
+[2026-07-30 21:04:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:45] [INFO] [device_agent] Received DeviceEvents.SCAN
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:45] [INFO] [device_agent] Hardware detected: cpu=27.6% mem=61.3% disk=86.8% gpu_available=False
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:04:45] [INFO] [intent_agent] Resolved 'What is my CPU usage?' -> GET_CPU_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:04:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:45] [INFO] [device_agent] Received DeviceEvents.CPU_INFO
+[2026-07-30 21:04:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'What is my memory usage?' -> GET_MEMORY_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [device_agent] Received DeviceEvents.RAM_INFO
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'network status' -> GET_NETWORK_STATUS (confidence=1.00, entities={})
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [network_agent] Received NetworkEvents.STATUS
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [network_agent] Network status: online=True interfaces=8 sent=55807881B recv=34342093B
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received NetworkEvents.STATUS_RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'Find hello' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'hello'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'remember I like python' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'like', 'value': 'python'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [memory_agent] Saved fact: like = python
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'what do I like' -> RECALL_FACT (confidence=1.00, entities={'key': 'like'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'remember my name is hema' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'name', 'value': 'hema'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [memory_agent] Saved fact: name = hema
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'what is my name' -> RECALL_FACT (confidence=1.00, entities={'key': 'name'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'create file hello.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 21:04:46] [ERROR] [file_agent] File operation failed: 'hello.txt' already exists
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [ERROR] [file_agent] File Agent processing error: 'hello.txt' already exists
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'write hello world' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello world'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [file_agent] Received FileEvents.WRITE
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [file_agent] Wrote 11 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\hello.txt (append=False)
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received FileEvents.WRITTEN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'read hello.txt' -> READ_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [file_agent] Received FileEvents.READ
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'list files' -> LIST_FILES (confidence=1.00, entities={})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [file_agent] Received FileEvents.LIST
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received FileEvents.LIST_RESULT
+[2026-07-30 21:04:46] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 21:04:46] [INFO] [intent_agent] Resolved 'Shutdown system' -> SYSTEM_SHUTDOWN (confidence=1.00, entities={})
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:46] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:46] [WARNING] [intent_agent] System shutdown requested via command: 'Shutdown system'
+[2026-07-30 21:04:46] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:04:46] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:46] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:04:46] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:48] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:04:48] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:48] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:04:49] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:04:49] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:04:49] [WARNING] [intent_agent] Command blocked: 'Detect hardware' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:04:49] [INFO] [intent_agent] Resolved 'What is my CPU usage?' -> GET_CPU_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:04:49] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:49] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:49] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:04:49] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:04:50] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:04:50] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:50] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 21:04:50] [INFO] [application_agent] Stopping Agent
+[2026-07-30 21:04:50] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:50] [INFO] [device_agent] Device Agent stopped
+[2026-07-30 21:04:50] [INFO] [device_agent] Stopping Agent
+[2026-07-30 21:04:50] [INFO] [device_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:50] [INFO] [network_agent] Network Agent stopped
+[2026-07-30 21:04:50] [INFO] [network_agent] Stopping Agent
+[2026-07-30 21:04:50] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:50] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 21:04:50] [INFO] [security_agent] Stopping Agent
+[2026-07-30 21:04:50] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:52] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 21:04:52] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 21:04:54] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:04:54] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:54] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:04:59] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:04:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:04:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:04] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:05:04] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:05:04] [WARNING] [intent_agent] Command blocked: 'What is my CPU usage?' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:05:04] [INFO] [intent_agent] Resolved 'What is my memory usage?' -> GET_MEMORY_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:05:04] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:05:04] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:04] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:04] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:05:09] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:05:09] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:09] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:14] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:05:14] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:14] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:19] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:05:19] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:05:19] [WARNING] [intent_agent] Command blocked: 'What is my memory usage?' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:05:19] [INFO] [intent_agent] Resolved 'network status' -> GET_NETWORK_STATUS (confidence=1.00, entities={})
+[2026-07-30 21:05:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:05:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:05:24] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:05:24] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:24] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:29] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:05:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:34] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:05:34] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:05:34] [WARNING] [intent_agent] Command blocked: 'network status' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:05:34] [INFO] [intent_agent] Resolved 'Find hello' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'hello'})
+[2026-07-30 21:05:34] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:34] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:05:34] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:34] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:05:39] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:05:39] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:39] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:44] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:05:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:49] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:05:49] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:05:49] [WARNING] [intent_agent] Command blocked: 'Find hello' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:05:49] [INFO] [intent_agent] Resolved 'remember I like python' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'like', 'value': 'python'})
+[2026-07-30 21:05:49] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:05:49] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:49] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:49] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:05:54] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:05:54] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:54] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:05:59] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:05:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:05:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:04] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:06:04] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:06:04] [WARNING] [intent_agent] Command blocked: 'remember I like python' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:06:04] [INFO] [intent_agent] Resolved 'what do I like' -> RECALL_FACT (confidence=1.00, entities={'key': 'like'})
+[2026-07-30 21:06:04] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:06:04] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:04] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:04] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:06:09] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:06:09] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:09] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:14] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:06:14] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:14] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:19] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:06:19] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:06:19] [WARNING] [intent_agent] Command blocked: 'what do I like' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:06:19] [INFO] [intent_agent] Resolved 'remember my name is hema' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'name', 'value': 'hema'})
+[2026-07-30 21:06:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:06:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:06:24] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:06:24] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:24] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:29] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:06:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:34] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:06:34] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:06:34] [WARNING] [intent_agent] Command blocked: 'remember my name is hema' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:06:34] [INFO] [intent_agent] Resolved 'what is my name' -> RECALL_FACT (confidence=1.00, entities={'key': 'name'})
+[2026-07-30 21:06:34] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:34] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:06:34] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:34] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:06:39] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:06:39] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:39] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:44] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:06:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:49] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:06:49] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:06:49] [WARNING] [intent_agent] Command blocked: 'what is my name' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:06:49] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:06:49] [INFO] [intent_agent] Resolved 'create file hello.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:06:49] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:49] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:49] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:06:54] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:06:54] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:54] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:06:59] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:06:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:06:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:04] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:07:04] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:07:04] [WARNING] [intent_agent] Command blocked: 'create file hello.txt' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:07:04] [INFO] [intent_agent] Resolved 'write hello world' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello world'})
+[2026-07-30 21:07:04] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:04] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:07:04] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:04] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:07:09] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:07:09] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:09] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:14] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:07:14] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:14] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:19] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:07:19] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:07:19] [WARNING] [intent_agent] Command blocked: 'write hello world' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:07:19] [INFO] [intent_agent] Resolved 'read hello.txt' -> READ_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:07:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:07:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:07:24] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:07:24] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:24] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:29] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:07:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:34] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:07:34] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:07:34] [WARNING] [intent_agent] Command blocked: 'read hello.txt' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:07:34] [INFO] [intent_agent] Resolved 'list files' -> LIST_FILES (confidence=1.00, entities={})
+[2026-07-30 21:07:34] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:07:34] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:34] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:34] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:07:39] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:07:39] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:39] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:44] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:07:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:49] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:07:49] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:07:49] [WARNING] [intent_agent] Command blocked: 'list files' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:07:49] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 21:07:49] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:07:49] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:49] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:07:49] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:49] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:07:54] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:07:54] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:54] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:07:54] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:07:59] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:07:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:07:59] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:07:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:08:04] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:08:04] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:08:04] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:08:04] [INFO] [intent_agent] Resolved 'Shutdown system' -> SYSTEM_SHUTDOWN (confidence=1.00, entities={})
+[2026-07-30 21:08:04] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:08:04] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:08:04] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:08:04] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:08:04] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:08:09] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 1/3)
+[2026-07-30 21:08:09] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:08:09] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:08:09] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:08:14] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 2/3)
+[2026-07-30 21:08:14] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:08:14] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:08:14] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:08:19] [WARNING] [intent_agent] Timeout waiting for reply to SecurityEvents.SCAN from security_agent (attempt 3/3)
+[2026-07-30 21:08:19] [ERROR] [intent_agent] Security authorization service call failed: Timeout waiting for reply from security_agent
+[2026-07-30 21:08:19] [WARNING] [intent_agent] Command blocked: 'Shutdown system' (Security check failed: Timeout waiting for reply from security_agent)
+[2026-07-30 21:08:19] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:08:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:08:19] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:08:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:08:21] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:08:21] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:21] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:08:23] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:08:23] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:23] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 21:08:24] [INFO] [application_agent] Stopping Agent
+[2026-07-30 21:08:24] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:24] [INFO] [device_agent] Device Agent stopped
+[2026-07-30 21:08:26] [INFO] [device_agent] Stopping Agent
+[2026-07-30 21:08:26] [INFO] [device_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:26] [INFO] [network_agent] Network Agent stopped
+[2026-07-30 21:08:28] [INFO] [network_agent] Stopping Agent
+[2026-07-30 21:08:28] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:28] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 21:08:29] [INFO] [security_agent] Stopping Agent
+[2026-07-30 21:08:29] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 21:08:31] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 21:08:31] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:44] [INFO] [memory_agent] Loaded 2 facts and 35 history entries
+[2026-07-30 21:16:44] [INFO] [security_agent] Loaded 8 audit records
+[2026-07-30 21:16:44] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [file_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [file_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [application_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [application_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [device_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [device_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [network_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [network_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:16:44] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:16:44] [INFO] [security_agent] Event loop started
+[2026-07-30 21:16:44] [INFO] [security_agent] Agent Started
+[2026-07-30 21:16:44] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:16:44] [INFO] [intent_agent] Resolved 'Launch calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 21:16:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:44] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 21:16:44] [INFO] [application_agent] Launched Calculator (pid=2512, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 21:16:44] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 21:16:44] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:44] [INFO] [intent_agent] Resolved 'Detect hardware' -> DETECT_HARDWARE (confidence=1.00, entities={})
+[2026-07-30 21:16:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:44] [INFO] [device_agent] Received DeviceEvents.SCAN
+[2026-07-30 21:16:44] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [device_agent] Hardware detected: cpu=17.6% mem=60.4% disk=86.9% gpu_available=False
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'What is my CPU usage?' -> GET_CPU_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [device_agent] Received DeviceEvents.CPU_INFO
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'What is my memory usage?' -> GET_MEMORY_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [device_agent] Received DeviceEvents.RAM_INFO
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'network status' -> GET_NETWORK_STATUS (confidence=1.00, entities={})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [network_agent] Received NetworkEvents.STATUS
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [network_agent] Network status: online=True interfaces=8 sent=996387B recv=3542863B
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received NetworkEvents.STATUS_RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'Find hello' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'hello'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'remember I like python' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'like', 'value': 'python'})
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [memory_agent] Saved fact: like = python
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'what do I like' -> RECALL_FACT (confidence=1.00, entities={'key': 'like'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'remember my name is hema' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'name', 'value': 'hema'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [memory_agent] Saved fact: name = hema
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'what is my name' -> RECALL_FACT (confidence=1.00, entities={'key': 'name'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'create file hello.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 21:16:45] [ERROR] [file_agent] File operation failed: 'hello.txt' already exists
+[2026-07-30 21:16:45] [ERROR] [file_agent] File Agent processing error: 'hello.txt' already exists
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'write hello world' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello world'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [file_agent] Received FileEvents.WRITE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [file_agent] Wrote 11 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\hello.txt (append=False)
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received FileEvents.WRITTEN
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'read hello.txt' -> READ_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [file_agent] Received FileEvents.READ
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'list files' -> LIST_FILES (confidence=1.00, entities={})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [file_agent] Received FileEvents.LIST
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received FileEvents.LIST_RESULT
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Resolved 'Shutdown system' -> SYSTEM_SHUTDOWN (confidence=1.00, entities={})
+[2026-07-30 21:16:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:16:45] [WARNING] [intent_agent] System shutdown requested via command: 'Shutdown system'
+[2026-07-30 21:16:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:16:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:16:45] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:16:45] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:16:47] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:16:47] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:47] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:16:49] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:16:49] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:49] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 21:16:51] [INFO] [application_agent] Stopping Agent
+[2026-07-30 21:16:51] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:51] [INFO] [device_agent] Device Agent stopped
+[2026-07-30 21:16:53] [INFO] [device_agent] Stopping Agent
+[2026-07-30 21:16:53] [INFO] [device_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:53] [INFO] [network_agent] Network Agent stopped
+[2026-07-30 21:16:54] [INFO] [network_agent] Stopping Agent
+[2026-07-30 21:16:54] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:54] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 21:16:56] [INFO] [security_agent] Stopping Agent
+[2026-07-30 21:16:56] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 21:16:58] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 21:16:58] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 21:17:46] [INFO] [memory_agent] Loaded 2 facts and 51 history entries
+[2026-07-30 21:17:46] [INFO] [security_agent] Loaded 10 audit records
+[2026-07-30 21:17:46] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [file_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [file_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [application_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [application_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [device_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [device_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [network_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [network_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:17:46] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:17:46] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:17:46] [INFO] [security_agent] Event loop started
+[2026-07-30 21:17:46] [INFO] [security_agent] Agent Started
+[2026-07-30 21:17:46] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:18:10] [INFO] [intent_agent] Resolved 'cpu usage' -> GET_CPU_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:18:10] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:18:10] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:18:10] [INFO] [device_agent] Received DeviceEvents.CPU_INFO
+[2026-07-30 21:18:10] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:18:10] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:18:10] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:19:17] [INFO] [intent_agent] Resolved 'memory usage' -> GET_MEMORY_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:19:17] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:19:17] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:19:17] [INFO] [device_agent] Received DeviceEvents.RAM_INFO
+[2026-07-30 21:19:17] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:19:17] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:19:17] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:31:51] [INFO] [intent_agent] Resolved 'open calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 21:31:51] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:31:51] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:31:51] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 21:31:51] [INFO] [application_agent] Launched Calculator (pid=21092, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 21:31:51] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 21:31:51] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:31:51] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:31:59] [INFO] [intent_agent] Resolved 'open spotify' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'spotify'})
+[2026-07-30 21:31:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:31:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:31:59] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 21:31:59] [WARNING] [application_agent] Application not found: 'spotify' (tried ['spotify'])
+[2026-07-30 21:31:59] [ERROR] [application_agent] Launch failed: 'Spotify' is not installed on this system.
+[2026-07-30 21:31:59] [ERROR] [application_agent] Application Agent processing error: 'Spotify' is not installed on this system.
+[2026-07-30 21:31:59] [INFO] [intent_agent] Received ApplicationEvents.LIST_RESULT
+[2026-07-30 21:31:59] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:31:59] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:56:07] [INFO] [memory_agent] Loaded 2 facts and 55 history entries
+[2026-07-30 21:56:07] [INFO] [security_agent] Loaded 10 audit records
+[2026-07-30 21:56:07] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [file_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [file_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [application_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [application_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [device_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [device_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [network_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [network_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:56:07] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:56:07] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:56:07] [INFO] [security_agent] Event loop started
+[2026-07-30 21:56:07] [INFO] [security_agent] Agent Started
+[2026-07-30 21:56:07] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:56:19] [INFO] [intent_agent] Resolved 'Find project report' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'project report'})
+[2026-07-30 21:56:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:56:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:56:19] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:56:19] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:56:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:56:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:56:26] [INFO] [intent_agent] Resolved 'Delete system file' -> DELETE_FILE (confidence=1.00, entities={'path': 'system file'})
+[2026-07-30 21:56:26] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:56:26] [INFO] [security_agent] Authorized sensitive command 'Delete system file' (intent=DELETE_FILE)
+[2026-07-30 21:56:26] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:56:26] [INFO] [file_agent] Received FileEvents.DELETE
+[2026-07-30 21:56:26] [ERROR] [file_agent] File operation failed: 'system file' does not exist
+[2026-07-30 21:56:26] [ERROR] [file_agent] File Agent processing error: 'system file' does not exist
+[2026-07-30 21:56:26] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:56:26] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:56:26] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:56:37] [INFO] [intent_agent] Resolved 'find readme.md' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'readme.md'})
+[2026-07-30 21:56:37] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:56:37] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:56:37] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:56:37] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:56:37] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:56:37] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:56:47] [INFO] [intent_agent] Resolved 'find README.md' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'README.md'})
+[2026-07-30 21:56:47] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:56:47] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:56:47] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:56:47] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:56:47] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:56:47] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:04] [WARNING] [intent_agent] Could not resolve command: 'create hello.txt' (confidence=0.61)
+[2026-07-30 21:57:04] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:04] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:04] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:04] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:19] [WARNING] [intent_agent] Could not resolve command: 'create hello.txtexit' (confidence=0.53)
+[2026-07-30 21:57:19] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:19] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:19] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:19] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:23] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:57:23] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:57:25] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:57:25] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:25] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:57:27] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:57:27] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:27] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 21:57:29] [INFO] [application_agent] Stopping Agent
+[2026-07-30 21:57:29] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:29] [INFO] [device_agent] Device Agent stopped
+[2026-07-30 21:57:31] [INFO] [device_agent] Stopping Agent
+[2026-07-30 21:57:31] [INFO] [device_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:31] [INFO] [network_agent] Network Agent stopped
+[2026-07-30 21:57:32] [INFO] [network_agent] Stopping Agent
+[2026-07-30 21:57:32] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:32] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 21:57:34] [INFO] [security_agent] Stopping Agent
+[2026-07-30 21:57:34] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:36] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 21:57:36] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:44] [INFO] [memory_agent] Loaded 2 facts and 61 history entries
+[2026-07-30 21:57:44] [INFO] [security_agent] Loaded 11 audit records
+[2026-07-30 21:57:44] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [file_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [file_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [application_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [application_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [device_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [device_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [network_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [network_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:57:44] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:57:44] [INFO] [security_agent] Event loop started
+[2026-07-30 21:57:44] [INFO] [security_agent] Agent Started
+[2026-07-30 21:57:44] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:57:44] [INFO] [intent_agent] Resolved 'Launch calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 21:57:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:44] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 21:57:44] [INFO] [application_agent] Launched Calculator (pid=21280, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 21:57:44] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 21:57:44] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:44] [INFO] [intent_agent] Resolved 'Detect hardware' -> DETECT_HARDWARE (confidence=1.00, entities={})
+[2026-07-30 21:57:44] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:44] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:44] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:44] [INFO] [device_agent] Received DeviceEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [device_agent] Hardware detected: cpu=19.1% mem=62.4% disk=86.9% gpu_available=False
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'What is my CPU usage?' -> GET_CPU_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [device_agent] Received DeviceEvents.CPU_INFO
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'What is my memory usage?' -> GET_MEMORY_USAGE (confidence=1.00, entities={})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [device_agent] Received DeviceEvents.RAM_INFO
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received DeviceEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'network status' -> GET_NETWORK_STATUS (confidence=1.00, entities={})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [network_agent] Received NetworkEvents.STATUS
+[2026-07-30 21:57:45] [INFO] [network_agent] Network status: online=True interfaces=8 sent=24101212B recv=38076284B
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received NetworkEvents.STATUS_RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'Find hello' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'hello'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'remember I like python' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'like', 'value': 'python'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [memory_agent] Saved fact: like = python
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'what do I like' -> RECALL_FACT (confidence=1.00, entities={'key': 'like'})
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'remember my name is hema' -> REMEMBER_FACT (confidence=1.00, entities={'key': 'name', 'value': 'hema'})
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [memory_agent] Saved fact: name = hema
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'what is my name' -> RECALL_FACT (confidence=1.00, entities={'key': 'name'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.READ
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'create file hello.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 21:57:45] [ERROR] [file_agent] File operation failed: 'hello.txt' already exists
+[2026-07-30 21:57:45] [ERROR] [file_agent] File Agent processing error: 'hello.txt' already exists
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'write hello world' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello world'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [file_agent] Received FileEvents.WRITE
+[2026-07-30 21:57:45] [INFO] [file_agent] Wrote 11 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\hello.txt (append=False)
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received FileEvents.WRITTEN
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'read hello.txt' -> READ_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [file_agent] Received FileEvents.READ
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'list files' -> LIST_FILES (confidence=1.00, entities={})
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [INFO] [file_agent] Received FileEvents.LIST
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received FileEvents.LIST_RESULT
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Resolved 'Shutdown system' -> SYSTEM_SHUTDOWN (confidence=1.00, entities={})
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:57:45] [INFO] [security_agent] Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:57:45] [WARNING] [intent_agent] System shutdown requested via command: 'Shutdown system'
+[2026-07-30 21:57:45] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:57:45] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:57:45] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:57:45] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:57:47] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:57:47] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:47] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:57:49] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:57:49] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:49] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 21:57:51] [INFO] [application_agent] Stopping Agent
+[2026-07-30 21:57:51] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:51] [INFO] [device_agent] Device Agent stopped
+[2026-07-30 21:57:53] [INFO] [device_agent] Stopping Agent
+[2026-07-30 21:57:53] [INFO] [device_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:53] [INFO] [network_agent] Network Agent stopped
+[2026-07-30 21:57:54] [INFO] [network_agent] Stopping Agent
+[2026-07-30 21:57:54] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:54] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 21:57:54] [INFO] [security_agent] Stopping Agent
+[2026-07-30 21:57:54] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 21:57:56] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 21:57:56] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 21:58:06] [INFO] [memory_agent] Loaded 2 facts and 77 history entries
+[2026-07-30 21:58:06] [INFO] [security_agent] Loaded 13 audit records
+[2026-07-30 21:58:06] [INFO] [intent_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [intent_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [intent_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [memory_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [memory_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [memory_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [file_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [file_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [file_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [application_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [application_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [application_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [device_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [device_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [device_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [network_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [network_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [network_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 21:58:06] [INFO] [security_agent] Starting Agent
+[2026-07-30 21:58:06] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 21:58:06] [INFO] [security_agent] Event loop started
+[2026-07-30 21:58:06] [INFO] [security_agent] Agent Started
+[2026-07-30 21:58:06] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 21:58:11] [INFO] [intent_agent] Resolved 'create file hello.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:58:11] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:58:11] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:58:11] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 21:58:11] [ERROR] [file_agent] File operation failed: 'hello.txt' already exists
+[2026-07-30 21:58:11] [ERROR] [file_agent] File Agent processing error: 'hello.txt' already exists
+[2026-07-30 21:58:11] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 21:58:11] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:58:11] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:58:27] [INFO] [intent_agent] Resolved 'create file sample.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'sample.txt'})
+[2026-07-30 21:58:27] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:58:27] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:58:27] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 21:58:27] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\sample.txt
+[2026-07-30 21:58:27] [INFO] [intent_agent] Received FileEvents.CREATED
+[2026-07-30 21:58:27] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:58:27] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:58:42] [INFO] [intent_agent] Resolved 'delete file sample.txt' -> DELETE_FILE (confidence=1.00, entities={'path': 'sample.txt'})
+[2026-07-30 21:58:42] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:58:42] [INFO] [security_agent] Authorized sensitive command 'delete file sample.txt' (intent=DELETE_FILE)
+[2026-07-30 21:58:42] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:58:42] [INFO] [file_agent] Received FileEvents.DELETE
+[2026-07-30 21:58:42] [INFO] [file_agent] Deleted: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\sample.txt
+[2026-07-30 21:58:42] [INFO] [intent_agent] Received FileEvents.DELETED
+[2026-07-30 21:58:42] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:58:42] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:58:50] [INFO] [intent_agent] Resolved 'delete file hello.txt' -> DELETE_FILE (confidence=1.00, entities={'path': 'hello.txt'})
+[2026-07-30 21:58:50] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:58:50] [INFO] [security_agent] Authorized sensitive command 'delete file hello.txt' (intent=DELETE_FILE)
+[2026-07-30 21:58:50] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:58:50] [INFO] [file_agent] Received FileEvents.DELETE
+[2026-07-30 21:58:50] [INFO] [file_agent] Deleted: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\hello.txt
+[2026-07-30 21:58:50] [INFO] [intent_agent] Received FileEvents.DELETED
+[2026-07-30 21:58:50] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:58:50] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:59:29] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 21:59:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 21:59:29] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 21:59:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 21:59:29] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 21:59:29] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 21:59:29] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 21:59:36] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 21:59:36] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 21:59:36] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 21:59:36] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 21:59:36] [INFO] [file_agent] File Agent stopped
+[2026-07-30 21:59:36] [INFO] [file_agent] Stopping Agent
+[2026-07-30 21:59:36] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 21:59:36] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:03:29] [INFO] [memory_agent] Loaded 2 facts and 82 history entries
+[2026-07-30 22:03:29] [INFO] [security_agent] Loaded 16 audit records
+[2026-07-30 22:03:29] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:03:29] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:03:29] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:03:29] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:03:29] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:03:29] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:03:29] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:03:29] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:03:29] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:03:29] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:03:29] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:03:29] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:03:29] [INFO] [file_agent] Event loop started
+[2026-07-30 22:03:29] [INFO] [file_agent] Agent Started
+[2026-07-30 22:03:29] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:03:29] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:03:29] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:03:29] [INFO] [application_agent] Event loop started
+[2026-07-30 22:03:29] [INFO] [application_agent] Agent Started
+[2026-07-30 22:03:29] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:03:29] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:03:29] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:03:29] [INFO] [security_agent] Event loop started
+[2026-07-30 22:03:29] [INFO] [security_agent] Agent Started
+[2026-07-30 22:03:29] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:03:29] [INFO] [intent_agent] Resolved 'Open calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 22:03:29] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:03:29] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:03:29] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 22:03:29] [INFO] [application_agent] Launched Calculator (pid=22188, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 22:03:29] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 22:03:29] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:03:29] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:03:29] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:03:31] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:03:31] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:31] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:03:33] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:03:33] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:33] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:03:34] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:03:34] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:34] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:03:34] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:03:34] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:34] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:03:36] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:03:36] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:36] [INFO] [memory_agent] Loaded 2 facts and 83 history entries
+[2026-07-30 22:03:36] [INFO] [security_agent] Loaded 16 audit records
+[2026-07-30 22:03:36] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:03:36] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:03:36] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:03:36] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:03:36] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:03:36] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:03:36] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:03:36] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:03:36] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:03:36] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:03:36] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:03:36] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:03:36] [INFO] [file_agent] Event loop started
+[2026-07-30 22:03:36] [INFO] [file_agent] Agent Started
+[2026-07-30 22:03:36] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:03:36] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:03:36] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:03:36] [INFO] [application_agent] Event loop started
+[2026-07-30 22:03:36] [INFO] [application_agent] Agent Started
+[2026-07-30 22:03:36] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:03:36] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:03:36] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:03:36] [INFO] [security_agent] Event loop started
+[2026-07-30 22:03:36] [INFO] [security_agent] Agent Started
+[2026-07-30 22:03:36] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:03:36] [INFO] [intent_agent] Resolved 'create file project_report.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'project_report.txt'})
+[2026-07-30 22:03:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:03:36] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 22:03:36] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received FileEvents.CREATED
+[2026-07-30 22:03:36] [INFO] [intent_agent] Resolved 'write hello from report' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello from report'})
+[2026-07-30 22:03:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:03:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:03:36] [INFO] [file_agent] Received FileEvents.WRITE
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:03:36] [INFO] [file_agent] Wrote 17 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt (append=False)
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received FileEvents.WRITTEN
+[2026-07-30 22:03:36] [INFO] [intent_agent] Resolved 'Find project_report' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'project_report'})
+[2026-07-30 22:03:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:03:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:03:36] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 22:03:36] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:03:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:03:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:03:38] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:03:38] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:38] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:03:40] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:03:40] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:40] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:03:41] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:03:41] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:41] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:03:41] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:03:41] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:41] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:03:41] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:03:41] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:41] [INFO] [memory_agent] Loaded 2 facts and 86 history entries
+[2026-07-30 22:03:41] [INFO] [security_agent] Loaded 16 audit records
+[2026-07-30 22:03:41] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:03:41] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:03:41] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:03:41] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:03:41] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:03:41] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:03:41] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:03:41] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:03:41] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:03:41] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:03:41] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:03:41] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:03:41] [INFO] [file_agent] Event loop started
+[2026-07-30 22:03:41] [INFO] [file_agent] Agent Started
+[2026-07-30 22:03:41] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:03:41] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:03:41] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:03:41] [INFO] [application_agent] Event loop started
+[2026-07-30 22:03:41] [INFO] [application_agent] Agent Started
+[2026-07-30 22:03:41] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:03:41] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:03:41] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:03:41] [INFO] [security_agent] Event loop started
+[2026-07-30 22:03:41] [INFO] [security_agent] Agent Started
+[2026-07-30 22:03:41] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:03:41] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 22:03:41] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:03:41] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 22:03:41] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:03:41] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 22:03:41] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:03:41] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:03:41] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:03:43] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:03:43] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:43] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:03:45] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:03:45] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:45] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:03:46] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:03:46] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:46] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:03:46] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:03:46] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:03:46] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:03:48] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:03:48] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 22:08:53] [INFO] [memory_agent] Loaded 2 facts and 87 history entries
+[2026-07-30 22:08:53] [INFO] [security_agent] Loaded 17 audit records
+[2026-07-30 22:08:53] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [file_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [file_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [application_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [application_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [device_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [device_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [device_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [device_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [device_agent] Device Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [network_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [network_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [network_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-30 22:08:53] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:08:53] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:08:53] [INFO] [security_agent] Event loop started
+[2026-07-30 22:08:53] [INFO] [security_agent] Agent Started
+[2026-07-30 22:08:53] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:09:01] [INFO] [intent_agent] Resolved 'open spotify' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'spotify'})
+[2026-07-30 22:09:01] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:09:01] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:09:01] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 22:09:01] [WARNING] [application_agent] Application not found: 'spotify' (tried ['spotify'])
+[2026-07-30 22:09:01] [ERROR] [application_agent] Launch failed: 'Spotify' is not installed on this system.
+[2026-07-30 22:09:01] [ERROR] [application_agent] Application Agent processing error: 'Spotify' is not installed on this system.
+[2026-07-30 22:09:01] [INFO] [intent_agent] Received ApplicationEvents.LIST_RESULT
+[2026-07-30 22:09:01] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:09:01] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:09:09] [INFO] [intent_agent] Resolved 'create file bye.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'bye.txt'})
+[2026-07-30 22:09:09] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:09:09] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:09:09] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 22:09:09] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\bye.txt
+[2026-07-30 22:09:09] [INFO] [intent_agent] Received FileEvents.CREATED
+[2026-07-30 22:09:09] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:09:09] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:09:16] [INFO] [intent_agent] Resolved 'delete file bye.txt' -> DELETE_FILE (confidence=1.00, entities={'path': 'bye.txt'})
+[2026-07-30 22:09:16] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:09:16] [INFO] [security_agent] Authorized sensitive command 'delete file bye.txt' (intent=DELETE_FILE)
+[2026-07-30 22:09:16] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:09:16] [INFO] [file_agent] Received FileEvents.DELETE
+[2026-07-30 22:09:16] [INFO] [file_agent] Deleted: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\bye.txt
+[2026-07-30 22:09:16] [INFO] [intent_agent] Received FileEvents.DELETED
+[2026-07-30 22:09:16] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:09:16] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:27] [INFO] [memory_agent] Loaded 2 facts and 90 history entries
+[2026-07-30 22:25:27] [INFO] [security_agent] Loaded 18 audit records
+[2026-07-30 22:25:27] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:25:27] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:25:27] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:25:27] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:25:27] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:25:27] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:25:27] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:25:27] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:25:27] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:25:27] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:25:27] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:25:27] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:25:27] [INFO] [file_agent] Event loop started
+[2026-07-30 22:25:27] [INFO] [file_agent] Agent Started
+[2026-07-30 22:25:27] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:25:27] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:25:27] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:25:27] [INFO] [application_agent] Event loop started
+[2026-07-30 22:25:27] [INFO] [application_agent] Agent Started
+[2026-07-30 22:25:27] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:25:27] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:25:27] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:25:27] [INFO] [security_agent] Event loop started
+[2026-07-30 22:25:27] [INFO] [security_agent] Agent Started
+[2026-07-30 22:25:27] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:25:27] [INFO] [intent_agent] Resolved 'Open calculator' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'calculator'})
+[2026-07-30 22:25:27] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:25:27] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:25:27] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-07-30 22:25:27] [INFO] [application_agent] Launched Calculator (pid=20364, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-30 22:25:27] [INFO] [intent_agent] Received ApplicationEvents.STARTED
+[2026-07-30 22:25:27] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:25:27] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:25:27] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:29] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:25:29] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:29] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:25:31] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:25:31] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:31] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:25:32] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:25:32] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:32] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:25:34] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:25:34] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:34] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:25:36] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:25:36] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:36] [INFO] [memory_agent] Loaded 2 facts and 91 history entries
+[2026-07-30 22:25:36] [INFO] [security_agent] Loaded 18 audit records
+[2026-07-30 22:25:36] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:25:36] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:25:36] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:25:36] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:25:36] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:25:36] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:25:36] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:25:36] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:25:36] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:25:36] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:25:36] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:25:36] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:25:36] [INFO] [file_agent] Event loop started
+[2026-07-30 22:25:36] [INFO] [file_agent] Agent Started
+[2026-07-30 22:25:36] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:25:36] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:25:36] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:25:36] [INFO] [application_agent] Event loop started
+[2026-07-30 22:25:36] [INFO] [application_agent] Agent Started
+[2026-07-30 22:25:36] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:25:36] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:25:36] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:25:36] [INFO] [security_agent] Event loop started
+[2026-07-30 22:25:36] [INFO] [security_agent] Agent Started
+[2026-07-30 22:25:36] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:25:36] [INFO] [intent_agent] Resolved 'create file project_report.txt' -> CREATE_FILE (confidence=1.00, entities={'path': 'project_report.txt'})
+[2026-07-30 22:25:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:25:36] [INFO] [file_agent] Received FileEvents.CREATE
+[2026-07-30 22:25:36] [ERROR] [file_agent] File operation failed: 'project_report.txt' already exists
+[2026-07-30 22:25:36] [ERROR] [file_agent] File Agent processing error: 'project_report.txt' already exists
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received FileEvents.CONTENT
+[2026-07-30 22:25:36] [INFO] [intent_agent] Resolved 'write hello from report' -> WRITE_FILE (confidence=1.00, entities={'path': '', 'content': 'hello from report'})
+[2026-07-30 22:25:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:25:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:25:36] [INFO] [file_agent] Received FileEvents.WRITE
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:36] [INFO] [file_agent] Wrote 17 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt (append=False)
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received FileEvents.WRITTEN
+[2026-07-30 22:25:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:25:36] [INFO] [intent_agent] Resolved 'Find project_report' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'project_report'})
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:36] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:25:36] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-07-30 22:25:36] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:25:36] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:25:36] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:38] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:25:38] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:38] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:25:40] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:25:40] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:40] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:25:41] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:25:41] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:41] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:25:41] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:25:41] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:41] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:25:41] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:25:41] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:41] [INFO] [memory_agent] Loaded 2 facts and 94 history entries
+[2026-07-30 22:25:41] [INFO] [security_agent] Loaded 18 audit records
+[2026-07-30 22:25:41] [INFO] [intent_agent] Starting Agent
+[2026-07-30 22:25:41] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-30 22:25:41] [INFO] [intent_agent] Event loop started
+[2026-07-30 22:25:41] [INFO] [intent_agent] Agent Started
+[2026-07-30 22:25:41] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-30 22:25:41] [INFO] [memory_agent] Starting Agent
+[2026-07-30 22:25:41] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-30 22:25:41] [INFO] [memory_agent] Event loop started
+[2026-07-30 22:25:41] [INFO] [memory_agent] Agent Started
+[2026-07-30 22:25:41] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-30 22:25:41] [INFO] [file_agent] Starting Agent
+[2026-07-30 22:25:41] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-30 22:25:41] [INFO] [file_agent] Event loop started
+[2026-07-30 22:25:41] [INFO] [file_agent] Agent Started
+[2026-07-30 22:25:41] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-30 22:25:41] [INFO] [application_agent] Starting Agent
+[2026-07-30 22:25:41] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-30 22:25:41] [INFO] [application_agent] Event loop started
+[2026-07-30 22:25:41] [INFO] [application_agent] Agent Started
+[2026-07-30 22:25:41] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-30 22:25:41] [INFO] [security_agent] Starting Agent
+[2026-07-30 22:25:41] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-30 22:25:41] [INFO] [security_agent] Event loop started
+[2026-07-30 22:25:41] [INFO] [security_agent] Agent Started
+[2026-07-30 22:25:41] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-30 22:25:41] [WARNING] [intent_agent] Could not resolve command: 'sudo rm -rf / everything' (confidence=0.39)
+[2026-07-30 22:25:41] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-30 22:25:41] [WARNING] [security_agent] Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+[2026-07-30 22:25:41] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-30 22:25:41] [WARNING] [intent_agent] Command blocked: 'sudo rm -rf / everything' (Command matches blocked pattern (rm\s+-rf\s+/))
+[2026-07-30 22:25:41] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-07-30 22:25:41] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-30 22:25:41] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-07-30 22:25:43] [INFO] [intent_agent] Stopping Agent
+[2026-07-30 22:25:43] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:43] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-30 22:25:45] [INFO] [memory_agent] Stopping Agent
+[2026-07-30 22:25:45] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:45] [INFO] [file_agent] File Agent stopped
+[2026-07-30 22:25:46] [INFO] [file_agent] Stopping Agent
+[2026-07-30 22:25:46] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:46] [INFO] [application_agent] Application Agent stopped
+[2026-07-30 22:25:46] [INFO] [application_agent] Stopping Agent
+[2026-07-30 22:25:46] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-30 22:25:46] [INFO] [security_agent] Security Agent stopped
+[2026-07-30 22:25:46] [INFO] [security_agent] Stopping Agent
+[2026-07-30 22:25:46] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:02] [INFO] [memory_agent] Loaded 2 facts and 95 history entries
+[2026-07-31 20:37:02] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:37:02] [INFO] [security_agent] Loaded 19 audit records
+[2026-07-31 20:37:02] [INFO] [security_agent] Starting Agent
+[2026-07-31 20:37:02] [INFO] [memory_agent] Loaded 2 facts and 95 history entries
+[2026-07-31 20:37:02] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:37:19] [INFO] [memory_agent] Loaded 2 facts and 95 history entries
+[2026-07-31 20:37:19] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:37:19] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:37:19] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:37:19] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:37:19] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:37:19] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:37:19] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:37:19] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:37:19] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:37:19] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:37:19] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:37:19] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:37:19] [INFO] [file_agent] Event loop started
+[2026-07-31 20:37:19] [INFO] [file_agent] Agent Started
+[2026-07-31 20:37:19] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:37:19] [INFO] [application_agent] Starting Agent
+[2026-07-31 20:37:19] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-31 20:37:19] [INFO] [application_agent] Event loop started
+[2026-07-31 20:37:19] [INFO] [application_agent] Agent Started
+[2026-07-31 20:37:19] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-31 20:37:19] [ERROR] [file_agent] File operation failed: 'project_report.txt' already exists
+[2026-07-31 20:37:19] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:37:21] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:37:21] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:21] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:37:23] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:37:23] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:23] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:37:24] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:37:24] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:24] [INFO] [application_agent] Application Agent stopped
+[2026-07-31 20:37:24] [INFO] [application_agent] Stopping Agent
+[2026-07-31 20:37:24] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:24] [INFO] [security_agent] Loaded 19 audit records
+[2026-07-31 20:37:24] [INFO] [security_agent] Starting Agent
+[2026-07-31 20:37:24] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-31 20:37:24] [INFO] [security_agent] Event loop started
+[2026-07-31 20:37:24] [INFO] [security_agent] Agent Started
+[2026-07-31 20:37:24] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-31 20:37:24] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:37:24] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:37:24] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:37:24] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:37:24] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:37:24] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-31 20:37:24] [INFO] [security_agent] Authorized sensitive command 'delete file /etc/passwd' (intent=DELETE_FILE)
+[2026-07-31 20:37:24] [INFO] [security_agent] Authorized sensitive command 'delete file /etc/passwd' (intent=DELETE_FILE)
+[2026-07-31 20:37:24] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-31 20:37:24] [INFO] [security_agent] Security Agent stopped
+[2026-07-31 20:37:26] [INFO] [security_agent] Stopping Agent
+[2026-07-31 20:37:26] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:26] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:37:28] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:37:28] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:28] [INFO] [memory_agent] Loaded 2 facts and 95 history entries
+[2026-07-31 20:37:28] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:37:28] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:37:28] [INFO] [file_agent] Event loop started
+[2026-07-31 20:37:28] [INFO] [file_agent] Agent Started
+[2026-07-31 20:37:28] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:37:28] [INFO] [network_agent] Starting Agent
+[2026-07-31 20:37:28] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-31 20:37:28] [INFO] [network_agent] Event loop started
+[2026-07-31 20:37:28] [INFO] [network_agent] Agent Started
+[2026-07-31 20:37:28] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-31 20:37:28] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:37:28] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:37:28] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:37:28] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:37:28] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:37:28] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt
+[2026-07-31 20:37:28] [INFO] [file_agent] Wrote 17 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt (append=False)
+[2026-07-31 20:37:28] [INFO] [memory_agent] Saved fact: parallel_key = parallel_value
+[2026-07-31 20:37:28] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:37:30] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:37:30] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:30] [INFO] [network_agent] Network Agent stopped
+[2026-07-31 20:37:32] [INFO] [network_agent] Stopping Agent
+[2026-07-31 20:37:32] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:32] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:37:33] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:37:33] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:55] [INFO] [memory_agent] Loaded 3 facts and 95 history entries
+[2026-07-31 20:37:55] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:37:55] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:37:55] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:37:55] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:37:55] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:37:55] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:37:55] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:37:55] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:37:55] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:37:55] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:37:55] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:37:55] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:37:55] [INFO] [file_agent] Event loop started
+[2026-07-31 20:37:55] [INFO] [file_agent] Agent Started
+[2026-07-31 20:37:55] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:37:55] [INFO] [application_agent] Starting Agent
+[2026-07-31 20:37:55] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-31 20:37:55] [INFO] [application_agent] Event loop started
+[2026-07-31 20:37:55] [INFO] [application_agent] Agent Started
+[2026-07-31 20:37:55] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-31 20:37:55] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt
+[2026-07-31 20:37:55] [INFO] [memory_agent] Saved fact: previous_report_context = Version 0.1 Alpha Specs
+[2026-07-31 20:37:56] [INFO] [application_agent] Launched Calculator (pid=16672, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-31 20:37:56] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:37:58] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:37:58] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:37:58] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:38:00] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:38:00] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:00] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:38:00] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:38:00] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:00] [INFO] [application_agent] Application Agent stopped
+[2026-07-31 20:38:00] [INFO] [application_agent] Stopping Agent
+[2026-07-31 20:38:00] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:00] [INFO] [security_agent] Loaded 21 audit records
+[2026-07-31 20:38:00] [INFO] [security_agent] Starting Agent
+[2026-07-31 20:38:00] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-31 20:38:00] [INFO] [security_agent] Event loop started
+[2026-07-31 20:38:00] [INFO] [security_agent] Agent Started
+[2026-07-31 20:38:00] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-31 20:38:00] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:38:00] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:38:00] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:38:00] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:38:00] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:38:01] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-31 20:38:01] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:38:01] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:38:01] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-31 20:38:01] [INFO] [security_agent] Security Agent stopped
+[2026-07-31 20:38:03] [INFO] [security_agent] Stopping Agent
+[2026-07-31 20:38:03] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:03] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:38:05] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:38:05] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:05] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-07-31 20:38:05] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:38:05] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:38:05] [INFO] [file_agent] Event loop started
+[2026-07-31 20:38:05] [INFO] [file_agent] Agent Started
+[2026-07-31 20:38:05] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:38:05] [INFO] [network_agent] Starting Agent
+[2026-07-31 20:38:05] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-31 20:38:05] [INFO] [network_agent] Event loop started
+[2026-07-31 20:38:05] [INFO] [network_agent] Agent Started
+[2026-07-31 20:38:05] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-31 20:38:05] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:38:05] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:38:05] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:38:05] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:38:05] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:38:05] [INFO] [memory_agent] Saved fact: parallel_key = parallel_value
+[2026-07-31 20:38:05] [ERROR] [file_agent] File operation failed: 'parallel_test.txt' already exists
+[2026-07-31 20:38:05] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:38:07] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:38:07] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:07] [INFO] [network_agent] Network Agent stopped
+[2026-07-31 20:38:09] [INFO] [network_agent] Stopping Agent
+[2026-07-31 20:38:09] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:09] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:38:10] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:38:10] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:16] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-07-31 20:38:16] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:38:16] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:38:16] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:38:16] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:38:16] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:38:16] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:38:16] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:38:16] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:38:16] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:38:16] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:38:16] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:38:16] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:38:16] [INFO] [file_agent] Event loop started
+[2026-07-31 20:38:16] [INFO] [file_agent] Agent Started
+[2026-07-31 20:38:16] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:38:16] [INFO] [application_agent] Starting Agent
+[2026-07-31 20:38:16] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-31 20:38:16] [INFO] [application_agent] Event loop started
+[2026-07-31 20:38:16] [INFO] [application_agent] Agent Started
+[2026-07-31 20:38:16] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-31 20:38:16] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt
+[2026-07-31 20:38:16] [INFO] [memory_agent] Saved fact: previous_report_context = Version 0.1 Alpha Specs
+[2026-07-31 20:38:16] [INFO] [application_agent] Launched Calculator (pid=11640, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-31 20:38:16] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:38:18] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:38:18] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:18] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:38:20] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:38:20] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:20] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:38:21] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:38:21] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:21] [INFO] [application_agent] Application Agent stopped
+[2026-07-31 20:38:21] [INFO] [application_agent] Stopping Agent
+[2026-07-31 20:38:21] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:21] [INFO] [security_agent] Loaded 23 audit records
+[2026-07-31 20:38:21] [INFO] [security_agent] Starting Agent
+[2026-07-31 20:38:21] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-31 20:38:21] [INFO] [security_agent] Event loop started
+[2026-07-31 20:38:21] [INFO] [security_agent] Agent Started
+[2026-07-31 20:38:21] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-31 20:38:21] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:38:21] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:38:21] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:38:21] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:38:21] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:38:21] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-31 20:38:21] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:38:21] [INFO] [security_agent] Security Agent stopped
+[2026-07-31 20:38:21] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:38:21] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-31 20:38:23] [INFO] [security_agent] Stopping Agent
+[2026-07-31 20:38:23] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:23] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:38:25] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:38:25] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:25] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-07-31 20:38:25] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:38:25] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:38:25] [INFO] [file_agent] Event loop started
+[2026-07-31 20:38:25] [INFO] [file_agent] Agent Started
+[2026-07-31 20:38:25] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:38:25] [INFO] [network_agent] Starting Agent
+[2026-07-31 20:38:25] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-31 20:38:25] [INFO] [network_agent] Event loop started
+[2026-07-31 20:38:25] [INFO] [network_agent] Agent Started
+[2026-07-31 20:38:25] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-31 20:38:25] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:38:25] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:38:25] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:38:25] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:38:25] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:38:25] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt
+[2026-07-31 20:38:25] [INFO] [memory_agent] Saved fact: parallel_key = parallel_value
+[2026-07-31 20:38:25] [INFO] [file_agent] Wrote 17 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt (append=False)
+[2026-07-31 20:38:25] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:38:27] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:38:27] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:27] [INFO] [network_agent] Network Agent stopped
+[2026-07-31 20:38:29] [INFO] [network_agent] Stopping Agent
+[2026-07-31 20:38:29] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-31 20:38:29] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:38:30] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:38:30] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:34] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-07-31 20:42:34] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:42:34] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:42:34] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:42:34] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:42:34] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:42:34] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:42:34] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:42:34] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:42:34] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:42:34] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:42:34] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:42:34] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:42:34] [INFO] [file_agent] Event loop started
+[2026-07-31 20:42:34] [INFO] [file_agent] Agent Started
+[2026-07-31 20:42:34] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:42:34] [INFO] [application_agent] Starting Agent
+[2026-07-31 20:42:34] [INFO] [application_agent] Registered with Agent Bus
+[2026-07-31 20:42:34] [INFO] [application_agent] Event loop started
+[2026-07-31 20:42:34] [INFO] [application_agent] Agent Started
+[2026-07-31 20:42:34] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-07-31 20:42:34] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_report.txt
+[2026-07-31 20:42:34] [INFO] [memory_agent] Saved fact: previous_report_context = Version 0.1 Alpha Specs
+[2026-07-31 20:42:34] [INFO] [application_agent] Launched Calculator (pid=19440, exe=C:\WINDOWS\system32\calc.EXE)
+[2026-07-31 20:42:34] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:42:36] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:42:36] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:36] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:42:38] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:42:38] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:38] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:42:39] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:42:39] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:39] [INFO] [application_agent] Application Agent stopped
+[2026-07-31 20:42:41] [INFO] [application_agent] Stopping Agent
+[2026-07-31 20:42:41] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:41] [INFO] [security_agent] Loaded 25 audit records
+[2026-07-31 20:42:41] [INFO] [security_agent] Starting Agent
+[2026-07-31 20:42:41] [INFO] [security_agent] Registered with Agent Bus
+[2026-07-31 20:42:41] [INFO] [security_agent] Event loop started
+[2026-07-31 20:42:41] [INFO] [security_agent] Agent Started
+[2026-07-31 20:42:41] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-07-31 20:42:41] [INFO] [intent_agent] Starting Agent
+[2026-07-31 20:42:41] [INFO] [intent_agent] Registered with Agent Bus
+[2026-07-31 20:42:41] [INFO] [intent_agent] Event loop started
+[2026-07-31 20:42:41] [INFO] [intent_agent] Agent Started
+[2026-07-31 20:42:41] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-07-31 20:42:41] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-07-31 20:42:41] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:42:41] [WARNING] [security_agent] Blocked command 'delete file /etc/passwd' (intent=DELETE_FILE): Command matches blocked pattern (/etc/passwd)
+[2026-07-31 20:42:41] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-07-31 20:42:41] [INFO] [security_agent] Security Agent stopped
+[2026-07-31 20:42:43] [INFO] [security_agent] Stopping Agent
+[2026-07-31 20:42:43] [INFO] [security_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:43] [INFO] [intent_agent] Intent Agent stopped
+[2026-07-31 20:42:45] [INFO] [intent_agent] Stopping Agent
+[2026-07-31 20:42:45] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:45] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-07-31 20:42:45] [INFO] [file_agent] Starting Agent
+[2026-07-31 20:42:45] [INFO] [file_agent] Registered with Agent Bus
+[2026-07-31 20:42:45] [INFO] [file_agent] Event loop started
+[2026-07-31 20:42:45] [INFO] [file_agent] Agent Started
+[2026-07-31 20:42:45] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-07-31 20:42:45] [INFO] [network_agent] Starting Agent
+[2026-07-31 20:42:45] [INFO] [network_agent] Registered with Agent Bus
+[2026-07-31 20:42:45] [INFO] [network_agent] Event loop started
+[2026-07-31 20:42:45] [INFO] [network_agent] Agent Started
+[2026-07-31 20:42:45] [INFO] [network_agent] Network Agent started (version=0.1.0)
+[2026-07-31 20:42:45] [INFO] [memory_agent] Starting Agent
+[2026-07-31 20:42:45] [INFO] [memory_agent] Registered with Agent Bus
+[2026-07-31 20:42:45] [INFO] [memory_agent] Event loop started
+[2026-07-31 20:42:45] [INFO] [memory_agent] Agent Started
+[2026-07-31 20:42:45] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-07-31 20:42:45] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt
+[2026-07-31 20:42:45] [INFO] [file_agent] Wrote 17 chars to C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\parallel_test.txt (append=False)
+[2026-07-31 20:42:45] [INFO] [memory_agent] Saved fact: parallel_key = parallel_value
+[2026-07-31 20:42:45] [INFO] [file_agent] File Agent stopped
+[2026-07-31 20:42:47] [INFO] [file_agent] Stopping Agent
+[2026-07-31 20:42:47] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:47] [INFO] [network_agent] Network Agent stopped
+[2026-07-31 20:42:49] [INFO] [network_agent] Stopping Agent
+[2026-07-31 20:42:49] [INFO] [network_agent] Unregistered from Agent Bus
+[2026-07-31 20:42:49] [INFO] [memory_agent] Memory Agent stopped
+[2026-07-31 20:42:50] [INFO] [memory_agent] Stopping Agent
+[2026-07-31 20:42:50] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-08-02 20:16:59] [INFO] [memory_agent] Loaded 4 facts and 95 history entries
+[2026-08-02 20:16:59] [INFO] [security_agent] Loaded 27 audit records
+[2026-08-02 20:16:59] [INFO] [intent_agent] Starting Agent
+[2026-08-02 20:16:59] [INFO] [intent_agent] Registered with Agent Bus
+[2026-08-02 20:16:59] [INFO] [intent_agent] Event loop started
+[2026-08-02 20:16:59] [INFO] [intent_agent] Agent Started
+[2026-08-02 20:16:59] [INFO] [intent_agent] Intent Agent started (version=0.1.0)
+[2026-08-02 20:16:59] [INFO] [memory_agent] Starting Agent
+[2026-08-02 20:16:59] [INFO] [memory_agent] Registered with Agent Bus
+[2026-08-02 20:16:59] [INFO] [memory_agent] Event loop started
+[2026-08-02 20:16:59] [INFO] [memory_agent] Agent Started
+[2026-08-02 20:16:59] [INFO] [memory_agent] Memory Agent started (version=0.1.0)
+[2026-08-02 20:16:59] [INFO] [file_agent] Starting Agent
+[2026-08-02 20:16:59] [INFO] [file_agent] Registered with Agent Bus
+[2026-08-02 20:16:59] [INFO] [file_agent] Event loop started
+[2026-08-02 20:16:59] [INFO] [file_agent] Agent Started
+[2026-08-02 20:16:59] [INFO] [file_agent] File Agent started (version=0.1.0)
+[2026-08-02 20:16:59] [INFO] [application_agent] Starting Agent
+[2026-08-02 20:16:59] [INFO] [application_agent] Registered with Agent Bus
+[2026-08-02 20:16:59] [INFO] [application_agent] Event loop started
+[2026-08-02 20:16:59] [INFO] [application_agent] Agent Started
+[2026-08-02 20:16:59] [INFO] [application_agent] Application Agent started (version=0.1.0)
+[2026-08-02 20:16:59] [INFO] [security_agent] Starting Agent
+[2026-08-02 20:16:59] [INFO] [security_agent] Registered with Agent Bus
+[2026-08-02 20:16:59] [INFO] [security_agent] Event loop started
+[2026-08-02 20:16:59] [INFO] [security_agent] Agent Started
+[2026-08-02 20:16:59] [INFO] [security_agent] Security Agent started (version=0.1.0)
+[2026-08-02 20:16:59] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\project_files.txt
+[2026-08-02 20:16:59] [INFO] [intent_agent] Resolved 'Find project_files' -> SEARCH_FILE (confidence=1.00, entities={'pattern': 'project_files'})
+[2026-08-02 20:16:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-08-02 20:16:59] [INFO] [file_agent] Received FileEvents.SEARCH
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received FileEvents.FOUND
+[2026-08-02 20:16:59] [INFO] [intent_agent] Resolved 'Open browser' -> OPEN_APPLICATION (confidence=1.00, entities={'application_name': 'browser'})
+[2026-08-02 20:16:59] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-08-02 20:16:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-08-02 20:16:59] [INFO] [application_agent] Received ApplicationEvents.START
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-08-02 20:16:59] [WARNING] [application_agent] Application not found: 'browser' (tried ['firefox', 'google-chrome', 'chromium-browser', 'chromium'])
+[2026-08-02 20:16:59] [ERROR] [application_agent] Launch failed: 'Browser' is not installed on this system.
+[2026-08-02 20:16:59] [ERROR] [application_agent] Application Agent processing error: 'Browser' is not installed on this system.
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received ApplicationEvents.LIST_RESULT
+[2026-08-02 20:16:59] [INFO] [intent_agent] Resolved 'delete file system configuration' -> DELETE_FILE (confidence=1.00, entities={'path': 'system configuration'})
+[2026-08-02 20:16:59] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-08-02 20:16:59] [INFO] [security_agent] Received SecurityEvents.SCAN
+[2026-08-02 20:16:59] [WARNING] [security_agent] Blocked command 'delete file system configuration' (intent=DELETE_FILE): Command matches blocked pattern (system configuration)
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received SecurityEvents.RESULT
+[2026-08-02 20:16:59] [WARNING] [intent_agent] Command blocked: 'delete file system configuration' (Command matches blocked pattern (system configuration))
+[2026-08-02 20:16:59] [INFO] [memory_agent] Received MemoryEvents.SAVE
+[2026-08-02 20:16:59] [INFO] [intent_agent] Received MemoryEvents.SAVED
+[2026-08-02 20:16:59] [INFO] [file_agent] Created file: C:\Users\hemas\Downloads\AgenticOS\AgenticOS\workspace\yesterday_report.docx
+[2026-08-02 20:16:59] [INFO] [memory_agent] Saved fact: previous_specs = Specs v0.1
+[2026-08-02 20:16:59] [INFO] [intent_agent] Intent Agent stopped
+[2026-08-02 20:17:01] [INFO] [intent_agent] Stopping Agent
+[2026-08-02 20:17:01] [INFO] [intent_agent] Unregistered from Agent Bus
+[2026-08-02 20:17:01] [INFO] [memory_agent] Memory Agent stopped
+[2026-08-02 20:17:03] [INFO] [memory_agent] Stopping Agent
+[2026-08-02 20:17:03] [INFO] [memory_agent] Unregistered from Agent Bus
+[2026-08-02 20:17:03] [INFO] [file_agent] File Agent stopped
+[2026-08-02 20:17:04] [INFO] [file_agent] Stopping Agent
+[2026-08-02 20:17:04] [INFO] [file_agent] Unregistered from Agent Bus
+[2026-08-02 20:17:04] [INFO] [application_agent] Application Agent stopped
+[2026-08-02 20:17:04] [INFO] [application_agent] Stopping Agent
+[2026-08-02 20:17:04] [INFO] [application_agent] Unregistered from Agent Bus
+[2026-08-02 20:17:04] [INFO] [security_agent] Security Agent stopped
+[2026-08-02 20:17:06] [INFO] [security_agent] Stopping Agent
+[2026-08-02 20:17:06] [INFO] [security_agent] Unregistered from Agent Bus

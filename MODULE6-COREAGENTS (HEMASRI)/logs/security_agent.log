@@ -1,0 +1,7 @@
+2026-07-29 23:55:05 | INFO     | security_agent | No existing audit log at data\security_audit.json; starting fresh
+2026-07-29 23:55:05 | INFO     | security_agent | Security Agent started (version=0.1.0)
+2026-07-30 20:57:27 | INFO     | security_agent | No existing audit log at data\security_audit.json; starting fresh
+2026-07-30 20:57:27 | INFO     | security_agent | Security Agent started (version=0.1.0)
+2026-07-30 20:57:28 | WARNING  | security_agent | Blocked command 'sudo rm -rf / everything' (intent=UNKNOWN): Command matches blocked pattern (rm\s+-rf\s+/)
+2026-07-30 20:57:28 | INFO     | security_agent | Authorized sensitive command 'Shutdown system' (intent=SYSTEM_SHUTDOWN)
+2026-07-30 20:57:28 | INFO     | security_agent | Security Agent stopped

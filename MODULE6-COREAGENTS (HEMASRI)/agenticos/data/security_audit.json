@@ -1,0 +1,11 @@
+{
+  "audit_log": [
+    {
+      "timestamp": "2026-08-02T14:58:37.848158+00:00",
+      "command": "delete file system configuration",
+      "intent": "DELETE_FILE",
+      "decision": "BLOCKED",
+      "reason": "Command matches blocked pattern (system configuration)"
+    }
+  ]
+}
