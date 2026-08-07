@@ -1,0 +1,5 @@
+network:
+  wifi: true
+  ethernet: true
+  proxy: ""
+  dns: auto

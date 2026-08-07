@@ -1,0 +1,4 @@
+security:
+  firewall: true
+  secure_boot: true
+  auto_lock: true
