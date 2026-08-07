@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Security Configuration Schema",
+  "type": "object",
+  "required": ["security"],
+  "properties": {
+    "security": {
+      "type": "object",
+      "required": [
+        "firewall",
+        "secure_boot",
+        "auto_lock"
+      ],
+      "properties": {
+        "firewall": {
+          "type": "boolean"
+        },
+        "secure_boot": {
+          "type": "boolean"
+        },
+        "auto_lock": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

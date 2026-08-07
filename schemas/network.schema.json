@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Network Configuration Schema",
+  "type": "object",
+  "required": ["network"],
+  "properties": {
+    "network": {
+      "type": "object",
+      "required": [
+        "wifi",
+        "ethernet",
+        "proxy",
+        "dns"
+      ],
+      "properties": {
+        "wifi": {
+          "type": "boolean"
+        },
+        "ethernet": {
+          "type": "boolean"
+        },
+        "proxy": {
+          "type": "string"
+        },
+        "dns": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

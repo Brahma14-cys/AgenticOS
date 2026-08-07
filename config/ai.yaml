@@ -1,0 +1,5 @@
+ai:
+  enabled: true
+  default_model: local
+  memory: true
+  voice: false

@@ -1,0 +1,6 @@
+system:
+  hostname: AgenticOS
+  version: "1.0.0"
+  language: en
+  timezone: Asia/Kolkata
+  debug: false

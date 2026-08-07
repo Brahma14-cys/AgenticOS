@@ -1,0 +1,40 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "title": "System Configuration",
+    "type": "object",
+    "required": [
+        "system"
+    ],
+    "properties": {
+        "system": {
+            "type": "object",
+            "required": [
+                "hostname",
+                "version",
+                "language",
+                "timezone",
+                "debug"
+            ],
+            "properties": {
+                "hostname": {
+                    "type": "string",
+                    "minLength": 1
+                },
+                "version": {
+                    "type": "string"
+                },
+                "language": {
+                    "type": "string"
+                },
+                "timezone": {
+                    "type": "string"
+                },
+                "debug": {
+                    "type": "boolean"
+                }
+            },
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false
+}

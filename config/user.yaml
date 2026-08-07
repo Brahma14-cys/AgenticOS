@@ -1,0 +1,5 @@
+user:
+  username: admin
+  theme: dark
+  font_size: 12
+  notifications: true

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI Configuration Schema",
+  "type": "object",
+  "required": ["ai"],
+  "properties": {
+    "ai": {
+      "type": "object",
+      "required": [
+        "enabled",
+        "default_model",
+        "memory",
+        "voice"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "default_model": {
+          "type": "string"
+        },
+        "memory": {
+          "type": "boolean"
+        },
+        "voice": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
