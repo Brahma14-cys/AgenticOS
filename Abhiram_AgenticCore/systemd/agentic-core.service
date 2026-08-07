@@ -1,0 +1,24 @@
+[Unit]
+Description=AgenticOS Core Service
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+
+User=root
+WorkingDirectory=/opt/AgenticOS
+
+ExecStart=/usr/bin/python3 /opt/AgenticOS/source/core/main.py
+
+Restart=always
+RestartSec=3
+
+StandardOutput=journal
+StandardError=journal
+
+SyslogIdentifier=agentic-core
+
+[Install]
+WantedBy=multi-user.target

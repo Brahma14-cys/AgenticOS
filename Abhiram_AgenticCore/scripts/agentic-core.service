@@ -1,0 +1,15 @@
+[Unit]
+Description=AgenticOS Core Service
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/AgenticOS
+ExecStart=/usr/bin/python3 /opt/AgenticOS/source/core/main.py
+Restart=on-failure
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

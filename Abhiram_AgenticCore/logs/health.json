@@ -1,0 +1,13 @@
+{
+    "service": "agentic-core",
+    "version": "0.1.0-alpha",
+    "state": "stopped",
+    "status": "unhealthy",
+    "cpu_percent": 0.6,
+    "memory_percent": 31.1,
+    "disk_percent": 40.5,
+    "uptime_seconds": 11.92,
+    "services_running": [],
+    "process_id": 6392,
+    "last_checked": "2026-07-29 15:00:06"
+}
